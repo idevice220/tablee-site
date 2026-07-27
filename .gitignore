@@ -1,0 +1,4 @@
+# Les captures d'écran de la fiche App Store ne font pas partie du site : elles
+# vivent dans ce dossier par commodité, mais publier ce dépôt ne doit pas les
+# publier avec.
+captures/
